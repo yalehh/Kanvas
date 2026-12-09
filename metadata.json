@@ -1,0 +1,6 @@
+{
+  "name": "Kanvas Cerita",
+  "description": "Studio produksi konten video pendek berbahasa Indonesia yang berjalan lokal di browser: dari ide, naskah, tokoh animasi SVG, gaya viral, latar bergerak, suara & musik, hingga ekspor video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
